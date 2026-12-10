@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音电商内容策略 S1–S4"
+  short_description: "从商品资料跑完买点、人群、场景和内容策略，也能接手前三步结果，单做 S4 组合。"
+  default_prompt: "使用 $douyin-content-strategy-skill，给我一份随行杯的拍摄优先级，告诉我第一条拍什么、怎么验证。"

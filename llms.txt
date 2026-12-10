@@ -1,0 +1,13 @@
+# 抖音电商内容策略 S1–S4 · Plan Douyin e-commerce videos from product research to creative tests
+
+> 抖音电商内容策略、电商选题、短视频营销、内容策略组合、拍摄计划。从商品资料跑完买点、人群、场景和内容策略，也能接手前三步结果，单做 S4 组合。用户想要完整策略或只做 S4 时使用。单独提炼买点、人群或场景时优先用对应专项技能。
+
+完整流程提供商品资料。只做 S4 时提供买点库、人群表和场景卡。
+
+- [Skill](https://github.com/zhengzhentao86/douyin-content-strategy-skill/blob/main/SKILL.md)
+- [Install](https://github.com/zhengzhentao86/douyin-content-strategy-skill/blob/main/docs/INSTALLATION.md)
+- [Example](https://github.com/zhengzhentao86/douyin-content-strategy-skill/blob/main/docs/EXAMPLES.md)
+- [FAQ](https://github.com/zhengzhentao86/douyin-content-strategy-skill/blob/main/docs/FAQ.md)
+- [中文导航](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-content-strategy-skill.html)
+
+本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。

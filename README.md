@@ -1,4 +1,28 @@
-# 抖音电商内容策略 Skill 工具包（学员版）
+# 抖音电商内容策略 S1–S4｜排出第一批拍摄任务
+
+从商品资料跑完买点、人群、场景和内容策略，也能接手前三步结果，单做 S4 组合。
+
+[郑镇涛 AI 电商技能库](https://zhengzhentao86.github.io/ai-ecommerce-skills/) · [在线示例](https://zhengzhentao86.github.io/ai-ecommerce-skills/douyin-content-strategy-skill.html) · [English](README_EN.md) · [下载技能包](https://github.com/zhengzhentao86/douyin-content-strategy-skill/releases/latest/download/douyin-content-strategy-skill.zip)
+
+## 这样开始
+
+完整流程提供商品资料。只做 S4 时提供买点库、人群表和场景卡。
+
+> 给我一份随行杯的拍摄优先级，告诉我第一条拍什么、怎么验证。
+
+**教学示例**　先测通勤开盖。第一版先给拎包困境，第二版先给开盖动作。其他镜头一致，先比较同口径的三秒留存。
+
+```bash
+npx skills add zhengzhentao86/douyin-content-strategy-skill --skill douyin-content-strategy-skill
+```
+
+[安装说明](docs/INSTALLATION.md) · [案例](docs/EXAMPLES.md) · [常见问题](docs/FAQ.md) · [场景选择](docs/USE-CASES.md)
+
+相关技能　[卖点转买点 S1](https://github.com/zhengzhentao86/sell-point-to-buy-point) · [使用场景挖掘 S3](https://github.com/zhengzhentao86/scene-mining-skill)
+
+**许可**　本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。
+
+---
 
 > 一句话：把"你的商品"变成"4 份可以直接用的报告"，最后告诉你——**先拍哪条视频、怎么拍、测什么数据**。
 
